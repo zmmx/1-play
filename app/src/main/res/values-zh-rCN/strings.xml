@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_search">搜索</string>
+    <string name="shortcut_voice">语音搜索</string>
+    <string name="shortcut_downloads">下载</string>
+    <string name="shortcut_history">历史记录</string>
+    <string name="shortcut_incognito">无痕模式</string>
+    <string name="widget_search_hint">搜索 1-play</string>
+    <string name="widget_search_description">搜索、下载和历史记录。拉高小部件可显示更多按钮。</string>
+    <string name="widget_playing">正在播放</string>
+    <string name="widget_playing_description">正在播放内容的封面和控制按钮，任意尺寸。</string>
+    <string name="widget_idle">未在播放</string>
+    <string name="widget_idle_hint">点按打开 1-play</string>
+    <string name="widget_private">私密播放</string>
+    <string name="widget_previous">上一个</string>
+    <string name="widget_toggle">播放或暂停</string>
+    <string name="widget_next">下一个</string>
+</resources>
